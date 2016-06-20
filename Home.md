@@ -1,0 +1,1 @@
+Die deutschsprachige Anwendung, "Munins Archiv", richtet sich in erster Linie an ehrenamtliche Arbeitsgruppen im Bereich der Archäologie. Ziel ist es eine digitale und zentrale Datenverwaltung zu erreichen.

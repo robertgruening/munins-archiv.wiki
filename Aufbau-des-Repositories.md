@@ -1,11 +1,14 @@
-**/db**
+**/db**  
+Die Skripte zum Erstellen und Befüllen der Datenbank befinden sich im Verzeichnis "db" (database -> Datenbank).
 
-Das Verzeichnis "db" steht für Datenbank und beinhaltet alle SQL-Skripte, um eine Datenbank zu erzeugen und mit einigen vorgegebenen Typen zu füllen.
+**/doc**  
+Die Dokumentation zum Projekt, inklusive der Handbücher, befindet sich im Verzeichnis "doc" (documents -> Dokumente).
 
-**/doc**
+**/prototypes**  
+Prozess-, Architektur- und Designstudien befinden sich in "prototypes" (prototypes -> Prototypen).
 
-"doc" steht für Documents (Dokumente) und enthält gegenwärtig ein Entwicklungshandbuch.
+**/pkg**  
+Programmbibliotheken und -erweiterungen von Drittanbietern sind in "pkg" (packages -> Pakete) gespeichert.
 
-**/src**
-
-Der Quellcode befindet sich unter "src" (Sources). Als Sprachen kommen hier HTML, JavaScript und PHP zum Einsatz.
+**/src**  
+Der Quellcode befindet sich unter "src" (sources -> Quellcode). Als Sprachen kommen hier HTML, JavaScript und PHP zum Einsatz.

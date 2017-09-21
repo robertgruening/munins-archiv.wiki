@@ -12,3 +12,6 @@ Programmbibliotheken und -erweiterungen von Drittanbietern sind in "pkg" (packag
 
 **/src**  
 Der Quellcode befindet sich unter "src" (sources -> Quellcode). Als Sprachen kommen hier HTML, JavaScript und PHP zum Einsatz.
+
+**/upgr**  
+Mit jeder neuen Programmversion müssen Änderungen durchgeführt werden, z. B. müssen neue Tabellen in die Datenbank hinzugefügt werden. Alles, was zu einem Upgrade gehört, befindet sich im Ordner "upgr".

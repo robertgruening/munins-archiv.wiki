@@ -20,7 +20,7 @@ Die **User Story** deckt einen konkreten Anwendungsfall ab, z. B. ein Benutzer l
   
 Der **Web Service** ist die Schnittstelle zwischen dem Client und den User Stories. Er bereitet Voraussetzungen für die User Story vor, führt die User Story aus und gibt das Ergebnis an den Client weiter.  
   
-Die **clientseitige Anwendungsschicht** besteht aus dem HTML, CSS und JavaScript (jQuery). Das JavaScript kümmert sich um die HTML-Controls, d.h. es legt diese an, befüllt diese mit Daten aus dem Web Service und erledigt die Fehleranzeige.
+Die **clientseitige Anwendungsschicht** besteht aus dem HTML, CSS und JavaScript (jQuery). Das JavaScript ist in zwei Schichten vertreten. Ein Teil des JavaScripts kommuniziert mit dem Web Service. Der andere Teil kümmert sich um die HTML-Controls, d.h. es legt diese an und befüllt diese mit Daten.
   
 # Web-Service-Architektur  
   
